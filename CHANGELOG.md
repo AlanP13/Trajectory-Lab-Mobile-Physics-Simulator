@@ -33,3 +33,5 @@ This changelog reconstructs the development history of the project.
 
 - 2021-06-15: debugging/improvements (reconstructed notes)
 
+- 2021-06-22: debugging/improvements (reconstructed notes)
+
